@@ -6,6 +6,7 @@
     csv: 'CSV', json: 'JSON', pdf: 'PDF',
        txt: 'Text', log: 'Text', md: 'Text', xml: 'Text', yaml: 'Text1',
   };
+    const dot = name.lastIndexOf('.');
 
   function getKind(name) {
     const dot = name.lastIndexOf('.');
