@@ -14,6 +14,17 @@
     }
   }
 
+  function update() {
+    $('message').textContent = '';
+    if (!current) return;
+    try {
+      $('parts').textContent = countParts(current.size, $('limit').valueAsNumber);
+    } catch (error) {
+      $('parts').textContent = '–';
+      $('message').textContent = error.message;
+    }
+  }
+  
   async function showFile(file) {
     current = null;
     $('result').hidden = true;
