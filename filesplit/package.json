@@ -1,0 +1,7 @@
+{
+  "name": "filesplit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Split large files in the browser to fit upload limits",
+  "scripts": { "test": "node --test" }
+}

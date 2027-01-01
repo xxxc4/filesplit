@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FileSplit</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>FileSplit</h1>
+    <p class="intro">Check how many parts a large file needs to fit an upload limit. Your file stays on your device.</p>
+
+    <label class="drop" id="drop">
+      <input type="file" id="file">
+      <strong>Choose a file</strong>
+      <span>or drop it here</span>
+    </label>
+
+    <div class="field">
+      <label for="limit">Maximum part size (MB)</label>
+      <input type="number" id="limit" min="1" step="1" value="90">
+    </div>
+
+    <p id="message" role="status"></p>
+
+    <section id="result" aria-labelledby="name" hidden>
+      <h2 id="name" dir="auto"></h2>
+      <dl>
+        <div><dt>Type</dt><dd id="kind"></dd></div>
+        <div><dt>Size</dt><dd id="size"></dd></div>
+        <div><dt>Parts needed</dt><dd id="parts"></dd></div>
+      </dl>
+      <div id="preview-box" hidden>
+        <h3>Start of file</h3>
+        <pre id="preview" dir="auto" tabindex="0"></pre>
+      </div>
+    </section>
+  </main>
+  <script src="filesplit.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
