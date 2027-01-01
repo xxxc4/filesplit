@@ -35,7 +35,18 @@
       unit += 1;
     }
 
-  
+
+  function formatSize(bytes) {
+    if (bytes < 1024) return `${bytes} B`;
+    const units = ['KB', 'MB', 'GB'];
+    let value = bytes / 1024;
+    let unit = 0;
+    while (value >= 1024 && unit < units.length - 1) {
+      value /= 1024;
+      unit += 1;
+    }
+
+    
   function countParts(bytes, limitMb) {
     if (!Number.isFinite(limitMb) || limitMb < 1) {
       throw new RangeError('The maximum part size must be at least 1 MB.');
