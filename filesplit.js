@@ -4,7 +4,7 @@
 
   const KINDS = {
     csv: 'CSV', json: 'JSON', pdf: 'PDF',
-       txt: 'Text', log: 'Text', md: 'Text', xml: 'Text', yaml: 'Text',
+       txt: 'Text', log: 'Text', md: 'Text', xml: 'Text', yaml: 'Text1',
   };
 
   function getKind(name) {
