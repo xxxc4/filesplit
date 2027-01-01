@@ -54,6 +54,14 @@
     $('result').hidden = false;
     update();
 
+        current = file;
+    const kind = getKind(file.name);
+    $('name').textContent = file.name;
+    $('kind').textContent = kind;
+    $('size').textContent = formatSize(file.size);
+    $('result').hidden = false;
+    update();
+
     if (kind === 'PDF' || kind === 'Other') return;
     try {
       const text = await readPreview(file);
